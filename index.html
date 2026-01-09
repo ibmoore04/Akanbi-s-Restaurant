@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akanbi's Restaurant | Fine Dining Experience</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header>
+      <div class="container">
+        <nav>
+          <a href="#" class="logo">Akanbi's Restaurant</a>
+
+          <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+          </div>
+
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Experience Culinary Excellence</h1>
+          <p>
+            At Akanbi's Restaurant, we combine the finest ingredients with
+            culinary artistry to create an unforgettable dining experience. Our
+            menu is inspired by seasonal produce and global flavors, crafted
+            with passion and precision.
+          </p>
+          <a href="#reservations" class="btn">Book a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <h2>Our Signature Dishes</h2>
+
+        <div class="menu-categories">
+          <button class="category-btn active" data-category="all">All</button>
+          <button class="category-btn" data-category="starters">
+            Starters
+          </button>
+          <button class="category-btn" data-category="mains">
+            Main Courses
+          </button>
+          <button class="category-btn" data-category="desserts">
+            Desserts
+          </button>
+          <button class="category-btn" data-category="drinks">Drinks</button>
+        </div>
+
+        <div class="menu-items">
+          <div class="menu-item" data-category="starters">
+            <div class="menu-item-header">
+              <h3>Truffle Arancini</h3>
+              <span class="menu-item-price">$14</span>
+            </div>
+            <p>
+              Crispy risotto balls filled with mozzarella and black truffle,
+              served with aioli.
+            </p>
+          </div>
+
+          <div class="menu-item" data-category="starters">
+            <div class="menu-item-header">
+              <h3>Beef Carpaccio</h3>
+              <span class="menu-item-price">$18</span>
+            </div>
+            <p>
+              Thinly sliced raw beef with capers, parmesan shavings, and lemon
+              olive oil.
+            </p>
+          </div>
+
+          <div class="menu-item" data-category="mains">
+            <div class="menu-item-header">
+              <h3>Herb-Crusted Lamb Rack</h3>
+              <span class="menu-item-price">$42</span>
+            </div>
+            <p>
+              New Zealand lamb with rosemary crust, served with roasted
+              vegetables and mint jus.
+            </p>
+          </div>
+
+          <div class="menu-item" data-category="mains">
+            <div class="menu-item-header">
+              <h3>Atlantic Salmon</h3>
+              <span class="menu-item-price">$36</span>
+            </div>
+            <p>
+              Pan-seared salmon with lemon butter sauce, asparagus, and dill
+              potatoes.
+            </p>
+          </div>
+
+          <div class="menu-item" data-category="desserts">
+            <div class="menu-item-header">
+              <h3>Chocolate Soufflé</h3>
+              <span class="menu-item-price">$12</span>
+            </div>
+            <p>
+              Warm chocolate soufflé with a molten center, served with vanilla
+              ice cream.
+            </p>
+          </div>
+
+          <div class="menu-item" data-category="desserts">
+            <div class="menu-item-header">
+              <h3>Tiramisu</h3>
+              <span class="menu-item-price">$10</span>
+            </div>
+            <p>
+              Classic Italian dessert with layers of coffee-soaked ladyfingers
+              and mascarpone.
+            </p>
+          </div>
+
+          <div class="menu-item" data-category="drinks">
+            <div class="menu-item-header">
+              <h3>Signature Cocktails</h3>
+              <span class="menu-item-price">$14</span>
+            </div>
+            <p>
+              Our mixologist's special creations using premium spirits and fresh
+              ingredients.
+            </p>
+          </div>
+
+          <div class="menu-item" data-category="drinks">
+            <div class="menu-item-header">
+              <h3>Wine Selection</h3>
+              <span class="menu-item-price">$12-$65</span>
+            </div>
+            <p>
+              Curated selection of fine wines from around the world, available
+              by glass or bottle.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <h2>Our Story</h2>
+
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              Established in 2010, Akanbi's Restaurant has become a landmark for
+              fine dining in the city. Our philosophy is simple: source the best
+              ingredients, prepare them with skill and passion, and serve them
+              in an elegant, welcoming atmosphere.
+            </p>
+            <p>
+              Our head chef, Mr. Akanbi, brings over 20 years of international
+              culinary experience to our kitchen. His innovative approach to
+              classic dishes has earned us numerous accolades and a loyal
+              following of discerning diners.
+            </p>
+            <p>
+              We believe in sustainability and support local farmers and
+              producers whenever possible. Our menu changes seasonally to
+              reflect the best produce available.
+            </p>
+            <a href="#reservations" class="btn">Visit Us</a>
+          </div>
+
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80"
+              alt="Restaurant interior"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation-section" id="reservations">
+      <div class="container">
+        <h2>Make a Reservation</h2>
+
+        <div class="reservation-form">
+          <form id="reservationForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  class="form-control"
+                  placeholder="Your Name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  class="form-control"
+                  placeholder="Your Email"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Date</label>
+                <input type="date" id="date" class="form-control" required />
+              </div>
+
+              <div class="form-group">
+                <label for="time">Time</label>
+                <select id="time" class="form-control" required>
+                  <option value="">Select Time</option>
+                  <option value="17:00">5:00 PM</option>
+                  <option value="17:30">5:30 PM</option>
+                  <option value="18:00">6:00 PM</option>
+                  <option value="18:30">6:30 PM</option>
+                  <option value="19:00">7:00 PM</option>
+                  <option value="19:30">7:30 PM</option>
+                  <option value="20:00">8:00 PM</option>
+                  <option value="20:30">8:30 PM</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <select id="guests" class="form-control" required>
+                  <option value="">Select Guests</option>
+                  <option value="1">1 Person</option>
+                  <option value="2">2 People</option>
+                  <option value="3">3 People</option>
+                  <option value="4">4 People</option>
+                  <option value="5">5 People</option>
+                  <option value="6">6 People</option>
+                  <option value="7">7 People</option>
+                  <option value="8">8+ People</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  class="form-control"
+                  placeholder="Your Phone"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="requests">Special Requests (Optional)</label>
+              <textarea
+                id="requests"
+                class="form-control"
+                rows="3"
+                placeholder="Dietary requirements, celebrations, etc."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn" style="width: 100%">
+              Book Table
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>Akanbi's Restaurant</h3>
+            <p>
+              Experience the art of fine dining in an elegant and welcoming
+              atmosphere.
+            </p>
+            <div class="social-icons">
+              <a href=""><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-tripadvisor"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h3>Contact Info</h3>
+            <p>
+              <i class="fas fa-map-marker-alt"></i> The Eko Atlantic City,
+              Victoria Island, Lagos, Nigeria
+            </p>
+            <p><i class="fas fa-phone"></i> 234-7053357203</p>
+            <p><i class="fas fa-envelope"></i> info@akanbirs.com</p>
+            <p><i class="fas fa-clock"></i> Open daily: 5PM - 11PM</p>
+          </div>
+
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">Our Story</a>
+            <a href="#reservations">Reservations</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p>&copy; 2025 Akanbi's Restaurant. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile Navigation Toggle
+      const hamburger = document.getElementById("hamburger");
+      const navLinks = document.getElementById("nav-links");
+
+      hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+        hamburger.innerHTML = navLinks.classList.contains("active")
+          ? '<i class="fas fa-times"></i>'
+          : '<i class="fas fa-bars"></i>';
+      });
+
+      // Close mobile menu when clicking on a link
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("active");
+          hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+        });
+      });
+
+      // Menu Filtering
+      const categoryBtns = document.querySelectorAll(".category-btn");
+      const menuItems = document.querySelectorAll(".menu-item");
+
+      categoryBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          // Remove active class from all buttons
+          categoryBtns.forEach((btn) => btn.classList.remove("active"));
+          // Add active class to clicked button
+          btn.classList.add("active");
+
+          const category = btn.getAttribute("data-category");
+
+          // Show/hide menu items based on category
+          menuItems.forEach((item) => {
+            if (
+              category === "all" ||
+              item.getAttribute("data-category") === category
+            ) {
+              item.style.display = "block";
+            } else {
+              item.style.display = "none";
+            }
+          });
+        });
+      });
+
+      // Form Submission
+      const reservationForm = document.getElementById("reservationForm");
+
+      reservationForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        // Get form values
+        const name = document.getElementById("name").value;
+        const date = document.getElementById("date").value;
+        const time = document.getElementById("time").value;
+
+        // In a real application, you would send this data to a server
+        // For this demo, we'll just show an alert
+        alert(
+          `Thank you, ${name}! Your reservation for ${date} at ${time} has been received. We will contact you shortly to confirm.`
+        );
+
+        // Reset form
+        reservationForm.reset();
+      });
+
+      // Set minimum date for reservation to today
+      const dateInput = document.getElementById("date");
+      const today = new Date().toISOString().split("T")[0];
+      dateInput.setAttribute("min", today);
+
+      // Smooth scrolling for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+
+          const targetId = this.getAttribute("href");
+          if (targetId === "#") return;
+
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            window.scrollTo({
+              top: targetElement.offsetTop - 80,
+              behavior: "smooth",
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
